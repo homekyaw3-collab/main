@@ -62,7 +62,7 @@ def run_web_server():
 # --- ၃။ Environment Variables မှ အချက်အလက်များ ယူခြင်း ---
 API_ID = int(os.environ.get("API_ID", "2040"))
 API_HASH = os.environ.get("API_HASH", "b18441a1ff607e10a989891a5462e627")
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "9003159874:AAF2pwD2vBVfv6Pml_O-09zahTCTiu41IhM")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "9003159874:AAGM8vxzZhGhl2efuveAD-ROKdqWwHW7Lv0")
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "5077408099"))
 STORAGE_CHANNEL = int(os.environ.get("STORAGE_CHANNEL", "-1005948773124"))
 ADMIN_USERNAME = os.environ.get("ADMIN_USERNAME", "kmtlotteryKing")
