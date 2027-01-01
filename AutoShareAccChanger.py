@@ -11,6 +11,9 @@ import asyncio
 from datetime import datetime, timezone
 from threading import Thread
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
+from pyrogram import Client, asyncio
+import asyncio
+asyncio.set_event_loop(asyncio.new_event_loop())
 from pyrogram import Client, filters
 from pyrogram.types import (
     ReplyKeyboardMarkup,
